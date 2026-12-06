@@ -9,6 +9,7 @@
 - **Student ID:** IT 24007
 - **Department:** Information and Communication Technology (ICT)
 - **University:** Mawlana Bhashani Science and Technology University
+- **Github Repo:** https://github.com/samir0407/Software-Engineering-and-Project-Management/tree/main/OPEN%20BOOK%20LONG-CT
 
 ---
 
